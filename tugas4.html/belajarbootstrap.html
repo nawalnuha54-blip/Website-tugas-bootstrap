@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Bootstrap</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+
+<body>
+  <section>
+    <nav class="navbar navbar-expand-lg bg-light">
+      <div class="container-fluid">
+        <img src="logo-black.png" alt="Proweb Logo" width="150" class="rounded-circle" alt="Logo" /></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <div class="dropdown">
+              <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Dropdown
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Sign-up</a></li>
+                <li><a class="dropdown-item" href="#">Login</a></li>
+                <li><a class="dropdown-item" href="#">Open Course</a></li>
+                <li><a class="dropdown-item" href="#">Setting</a></li>
+              </ul>
+            </div>
+            <li class="nav-item">
+              <a class="nav-link disabled">Disabled</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-primary" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="container">
+      <div class="row">
+        <div class="col align-self-center">
+          <h1 style="font-family: 'montserrat';">Hello! <br>Welcome to My Website</h1>
+          <p class="mt-3 mb-4">
+            To study Web Development for beginner
+            <br>such as, HTML, CSS, PHP, Java Script, etc.
+          </P>
+          <a href="#" class="btn btn-primary">Start</a>
+        </div>
+        <div class="col d-none d-lg-block d-xl-block">
+          <img src="webdev.jpg" alt="Web Development" width="600" />
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-3 g-4 mt-5 mb-5">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="htmlpict.png" img height="180" class="card-img-top" alt="HTML">
+            <div class="card-body">
+              <h5 class="card-title">HTML</h5>
+              <p class="card-text">HTML (HyperText Markup Language) is a standard markup language used to create and
+                structure content on web pages. HTML is not a programming language, but rather a series of markup or
+                tags that tell web browsers how to display text, images, and other elements.</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="csspict.png" img height="180" class="card-img-top" alt="CSS">
+            <div class="card-body">
+              <h5 class="card-title">CSS</h5>
+              <p class="card-text">CSS, stands forCascading Style Sheets , is a language used to design and organize the
+                visual appearance of web pages. Along with HTML (which provides content structure), CSS is responsible
+                for making websites more visually appealing, user-friendly, and responsive across devices.</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="jspict.webp" img height="180" class="card-img-top" alt="Java Script">
+            <div class="card-body">
+              <h5 class="card-title">JS</h5>
+              <p class="card-text">JS, short for JavaScript, is a high-level, dynamic programming language used to make
+                web pages more interactive.Along with HTML and CSS, JavaScript is one of the core technologies of the
+                World Wide Web.</p>
+            </div>
+            <div class="card-footer">
+              <small class="text-muted">Last updated 3 mins ago</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+  <script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+</html>
